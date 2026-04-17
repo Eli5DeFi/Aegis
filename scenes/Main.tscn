@@ -1,0 +1,45 @@
+[gd_scene load_steps=2 format=3 uid="uid://dmainaegis01"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+
+[node name="Main" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_main")
+
+[node name="BG" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.08, 0.07, 0.12, 1)
+
+[node name="V" type="VBoxContainer" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -140.0
+offset_right = 220.0
+offset_bottom = 140.0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Title" type="Label" parent="V"]
+text = "AEGIS"
+theme_override_font_sizes/font_size = 64
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="V"]
+text = "High-Stakes Heroes Chess"
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+
+[node name="Play" type="Button" parent="V"]
+text = "Begin the gambit"
+custom_minimum_size = Vector2(280, 48)
+size_flags_horizontal = 4
+
+[node name="Quit" type="Button" parent="V"]
+text = "Leave the table"
+custom_minimum_size = Vector2(280, 40)
+size_flags_horizontal = 4
